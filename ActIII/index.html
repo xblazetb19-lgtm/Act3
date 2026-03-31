@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Act-III Music</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="app">
+        <main id="screen-content">
+            </main>
+
+        <div id="mini-player" class="hidden">
+            <div class="progress-bar-mini"></div>
+            <div class="flex-player">
+                <img id="mini-cover" src="" alt="">
+                <div class="info">
+                    <h4 id="mini-title">Titre</h4>
+                    <p id="mini-artist">Artiste</p>
+                </div>
+                <button id="btn-play-mini">▶</button>
+            </div>
+        </div>
+
+        <nav class="bottom-nav">
+            <button onclick="router('home')">🏠<span>Accueil</span></button>
+            <button onclick="router('search')">🔍<span>Recherche</span></button>
+            <button onclick="router('library')">📚<span>Bibliothèque</span></button>
+            <button onclick="router('profile')">👤<span>Profil</span></button>
+        </nav>
+    </div>
+    
+    <script src="js/supabase.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

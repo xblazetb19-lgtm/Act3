@@ -1,0 +1,72 @@
+:root {
+    --bg: #0a0a0a;
+    --neon: #1db954;
+    --surface: #1a1a1a;
+}
+
+body {
+    background: var(--bg);
+    color: white;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+}
+
+/* TIER LIST STYLE */
+.tier-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 15px;
+}
+
+.tier-row {
+    display: flex;
+    background: var(--surface);
+    border-radius: 8px;
+    overflow: hidden;
+    min-height: 60px;
+}
+
+.rank-label {
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: black;
+}
+
+.rank-S { border-left: 5px solid #ff7f7f; } .rank-S .rank-label { background: #ff7f7f; }
+.rank-A { border-left: 5px solid #ffbf7f; } .rank-A .rank-label { background: #ffbf7f; }
+.rank-B { border-left: 5px solid #ffff7f; } .rank-B .rank-label { background: #ffff7f; }
+.rank-C { border-left: 5px solid #7fff7f; } .rank-C .rank-label { background: #7fff7f; }
+
+.rank-items {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    overflow-x: auto;
+}
+
+.rank-items img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255,255,255,0.1);
+}
+
+/* NAVBAR */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 70px;
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: env(safe-area-inset-bottom);
+}
